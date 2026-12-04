@@ -33,38 +33,136 @@ async function loadWords() {
 
     try {
 
-        const response =
-            await fetch("czech_russian_words.json");
+        // Проверяем, открыт ли режим внутри конкретного урока
+        const lessonId =
+            new URLSearchParams(window.location.search)
+                .get("lesson");
 
-        if (!response.ok) {
-            throw new Error(
-                `Ошибка загрузки JSON: ${response.status}`
+
+        // =========================
+        // ЕСЛИ ЕСТЬ УРОК
+        // =========================
+
+        if (lessonId) {
+
+            const response =
+                await fetch("/api/lessons");
+
+
+            if (!response.ok) {
+
+                throw new Error(
+                    `Ошибка загрузки уроков: ${response.status}`
+                );
+
+            }
+
+
+            const data =
+                await response.json();
+
+
+            const lessons =
+                data.lessons || [];
+
+
+            const lesson =
+                lessons.find(
+                    item => item.id === lessonId
+                );
+
+
+            if (!lesson) {
+
+                throw new Error(
+                    "Урок не найден"
+                );
+
+            }
+
+
+            words =
+                lesson.words || [];
+
+
+            if (words.length === 0) {
+
+                throw new Error(
+                    "В этом уроке пока нет слов."
+                );
+
+            }
+
+
+            console.log(
+                "Загружены слова урока:",
+                lesson.title,
+                words.length
             );
+
         }
 
-        words = await response.json();
 
-        if (
-            !Array.isArray(words) ||
-            words.length === 0
-        ) {
-            throw new Error(
-                "JSON не содержит слов"
+        // =========================
+        // ЕСЛИ УРОК НЕ УКАЗАН
+        // =========================
+
+        else {
+
+            const response =
+                await fetch("czech_russian_words.json");
+
+
+            if (!response.ok) {
+
+                throw new Error(
+                    `Ошибка загрузки JSON: ${response.status}`
+                );
+
+            }
+
+
+            words =
+                await response.json();
+
+
+            if (
+                !Array.isArray(words) ||
+                words.length === 0
+            ) {
+
+                throw new Error(
+                    "JSON не содержит слов"
+                );
+
+            }
+
+
+            console.log(
+                "Загружены общие слова:",
+                words.length
             );
+
         }
+
 
         nextQuestion();
+
 
     } catch (error) {
 
         console.error(error);
 
+
         wordElement.textContent =
             "Ошибка загрузки слов";
 
+
         inputElement.disabled = true;
         checkButton.disabled = true;
+
     }
+
 }
 
 

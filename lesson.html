@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Урок</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="lesson-page">
+
+        <a href="index.html" class="back-link">← Все уроки</a>
+
+        <section class="lesson-header">
+            <div>
+                <h1 id="lessonTitle">Загрузка...</h1>
+                <p id="lessonTopic"></p>
+            </div>
+
+            <button id="editLessonBtn" class="secondary-btn">
+                ✏️ Изменить урок
+            </button>
+        </section>
+
+
+        <!-- =========================
+             TESTS
+        ========================== -->
+
+        <section class="lesson-section">
+
+            <h2>Тренировка</h2>
+
+            <div class="test-buttons">
+
+                <a id="testCzRu" class="test-button" href="#">
+                    🇨🇿 → 🇷🇺
+                    <span>Выбрать перевод</span>
+                </a>
+
+                <a id="testRuCz" class="test-button" href="#">
+                    🇷🇺 → 🇨🇿
+                    <span>Выбрать чешское слово</span>
+                </a>
+
+                <a id="testWriteRu" class="test-button" href="#">
+                    ✍️ 🇨🇿 → 🇷🇺
+                    <span>Написать перевод</span>
+                </a>
+
+                <a id="testWriteCz" class="test-button" href="#">
+                    ✍️ 🇷🇺 → 🇨🇿
+                    <span>Написать по-чешски</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             WORDS
+        ========================== -->
+
+        <section class="lesson-section">
+
+            <div class="section-title-row">
+
+                <div>
+                    <h2>Слова урока</h2>
+                    <p id="wordsCount">0 слов</p>
+                </div>
+
+                <button id="addWordBtn" class="primary-btn">
+                    + Добавить слово
+                </button>
+
+            </div>
+
+
+            <div id="wordsList" class="words-list">
+
+                <div class="empty-message">
+                    В этом уроке пока нет слов.
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         ADD WORD MODAL
+    ========================== -->
+
+    <div id="wordModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <h2>Добавить слово</h2>
+
+            <label>
+                Чешское слово
+
+                <input
+                    type="text"
+                    id="czechWord"
+                    placeholder="například: dům"
+                    autocomplete="off"
+                >
+            </label>
+
+
+            <label>
+                Русский перевод
+
+                <input
+                    type="text"
+                    id="russianWord"
+                    placeholder="например: дом"
+                    autocomplete="off"
+                >
+            </label>
+
+
+            <div class="modal-actions">
+
+                <button id="cancelWordBtn" class="secondary-btn">
+                    Отмена
+                </button>
+
+                <button id="saveWordBtn" class="primary-btn">
+                    Добавить
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         EDIT LESSON MODAL
+    ========================== -->
+
+    <div id="lessonModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <h2>Изменить урок</h2>
+
+            <label>
+                Название урока
+
+                <input
+                    type="text"
+                    id="editLessonTitle"
+                    autocomplete="off"
+                >
+            </label>
+
+
+            <label>
+                Тема / описание
+
+                <input
+                    type="text"
+                    id="editLessonTopic"
+                    placeholder="Например: Знакомство"
+                    autocomplete="off"
+                >
+            </label>
+
+
+            <div class="modal-actions">
+
+                <button id="cancelLessonBtn" class="secondary-btn">
+                    Отмена
+                </button>
+
+                <button id="saveLessonBtn" class="primary-btn">
+                    Сохранить
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="lesson.js"></script>
+
+</body>
+</html>

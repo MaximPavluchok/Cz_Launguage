@@ -96,44 +96,123 @@ async function loadWords() {
 
     try {
 
-        const response =
-            await fetch("czech_russian_words.json");
+        // Проверяем, открыт ли тест внутри конкретного урока
+        const lessonId =
+            new URLSearchParams(window.location.search)
+                .get("lesson");
 
 
-        if (!response.ok) {
+        // =========================
+        // ЕСЛИ ЕСТЬ УРОК
+        // =========================
 
-            throw new Error(
-                `Ошибка загрузки JSON: ${response.status}`
+        if (lessonId) {
+
+            const response =
+                await fetch("/api/lessons");
+
+
+            if (!response.ok) {
+
+                throw new Error(
+                    `Ошибка загрузки уроков: ${response.status}`
+                );
+
+            }
+
+
+            const data =
+                await response.json();
+
+
+            const lessons =
+                data.lessons || [];
+
+
+            const lesson =
+                lessons.find(
+                    item => item.id === lessonId
+                );
+
+
+            if (!lesson) {
+
+                throw new Error(
+                    "Урок не найден"
+                );
+
+            }
+
+
+            words =
+                lesson.words || [];
+
+
+            if (words.length < 4) {
+
+                throw new Error(
+                    "В этом уроке должно быть минимум 4 слова для теста."
+                );
+
+            }
+
+
+            console.log(
+                "Загружены слова урока:",
+                lesson.title,
+                words.length
             );
 
         }
 
 
-        words = await response.json();
+        // =========================
+        // ЕСЛИ УРОК НЕ УКАЗАН
+        // =========================
+
+        else {
+
+            const response =
+                await fetch("czech_russian_words.json");
 
 
-        if (!Array.isArray(words)) {
+            if (!response.ok) {
 
-            throw new Error(
-                "JSON должен содержать массив слов"
+                throw new Error(
+                    `Ошибка загрузки JSON: ${response.status}`
+                );
+
+            }
+
+
+            words =
+                await response.json();
+
+
+            if (!Array.isArray(words)) {
+
+                throw new Error(
+                    "JSON должен содержать массив слов"
+                );
+
+            }
+
+
+            if (words.length < 4) {
+
+                throw new Error(
+                    "В JSON должно быть минимум 4 слова"
+                );
+
+            }
+
+
+            console.log(
+                "Загружены общие слова:",
+                words.length
             );
 
         }
-
-
-        if (words.length < 4) {
-
-            throw new Error(
-                "В JSON должно быть минимум 4 слова"
-            );
-
-        }
-
-
-        console.log(
-            "Слова загружены:",
-            words.length
-        );
 
 
         nextQuestion();

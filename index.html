@@ -1,141 +1,133 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Česky — Изучение чешского</title>
+    <title>Česky — Мои уроки</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <main class="menu">
+<div class="lessons-page">
 
-        <div class="menu-header">
+    <header class="lessons-header">
 
-            <div class="menu-label">
-                ČESKY
-            </div>
-
-            <h1>
-                Изучение чешского
-            </h1>
-
-            <p>
-                Выберите режим обучения
-            </p>
-
+        <div>
+            <h1>Česky</h1>
+            <p>Мои уроки</p>
         </div>
 
+        <button
+            class="add-lesson-button"
+            id="addLessonButton"
+        >
+            + Добавить урок
+        </button>
 
-        <div class="modes">
-
-            <a href="test.html" class="mode">
-
-                <div class="mode-number">
-                    01
-                </div>
-
-                <div class="mode-content">
-
-                    <div class="mode-title">
-                        Чешский → Русский
-                    </div>
-
-                    <div class="mode-description">
-                        Выберите правильный перевод
-                    </div>
-
-                </div>
-
-                <div class="mode-arrow">
-                    →
-                </div>
-
-            </a>
+    </header>
 
 
-            <a href="page2.html" class="mode">
+    <main>
 
-                <div class="mode-number">
-                    02
-                </div>
-
-                <div class="mode-content">
-
-                    <div class="mode-title">
-                        Русский → Чешский
-                    </div>
-
-                    <div class="mode-description">
-                        Выберите правильное чешское слово
-                    </div>
-
-                </div>
-
-                <div class="mode-arrow">
-                    →
-                </div>
-
-            </a>
-
-
-            <a href="mode-write.html" class="mode">
-
-                <div class="mode-number">
-                    03
-                </div>
-
-                <div class="mode-content">
-
-                    <div class="mode-title">
-                        Чешский → Русский
-                    </div>
-
-                    <div class="mode-description">
-                        Напишите перевод самостоятельно
-                    </div>
-
-                </div>
-
-                <div class="mode-arrow">
-                    →
-                </div>
-
-            </a>
-
-
-            <a href="mode-write-cz.html" class="mode">
-
-                <div class="mode-number">
-                    04
-                </div>
-
-                <div class="mode-content">
-
-                    <div class="mode-title">
-                        Русский → Чешский
-                    </div>
-
-                    <div class="mode-description">
-                        Напишите чешское слово самостоятельно
-                    </div>
-
-                </div>
-
-                <div class="mode-arrow">
-                    →
-                </div>
-
-            </a>
-
+        <div
+            class="lessons-list"
+            id="lessonsList"
+        >
+            <div class="loading">
+                Загружаем уроки...
+            </div>
         </div>
 
     </main>
 
-</body>
+</div>
 
+
+<!-- =========================================
+     MODAL — СОЗДАНИЕ УРОКА
+========================================= -->
+
+<div
+    class="modal hidden"
+    id="lessonModal"
+>
+
+    <div class="modal-content">
+
+        <div class="modal-header">
+
+            <h2>Новый урок</h2>
+
+            <button
+                class="modal-close"
+                id="closeModalButton"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="lessonTitle">
+                Заголовок
+            </label>
+
+            <input
+                type="text"
+                id="lessonTitle"
+                placeholder="УРОК 1"
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label for="lessonTopic">
+                Тема урока
+                <span>(не обязательно)</span>
+            </label>
+
+            <input
+                type="text"
+                id="lessonTopic"
+                placeholder="Например: Знакомство"
+                autocomplete="off"
+            >
+
+        </div>
+
+
+        <div class="modal-buttons">
+
+            <button
+                class="button secondary"
+                id="cancelLessonButton"
+            >
+                Отмена
+            </button>
+
+            <button
+                class="button primary"
+                id="createLessonButton"
+            >
+                Создать
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="lessons.js"></script>
+
+</body>
 </html>
