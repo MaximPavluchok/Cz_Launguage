@@ -1,0 +1,4166 @@
+[
+  {
+    "czech": "já",
+    "russian": "я"
+  },
+  {
+    "czech": "on",
+    "russian": "он"
+  },
+  {
+    "czech": "ona",
+    "russian": "она"
+  },
+  {
+    "czech": "to",
+    "russian": "это"
+  },
+  {
+    "czech": "my",
+    "russian": "мы"
+  },
+  {
+    "czech": "ony",
+    "russian": "они"
+  },
+  {
+    "czech": "mě",
+    "russian": "мне"
+  },
+  {
+    "czech": "vy",
+    "russian": "ты"
+  },
+  {
+    "czech": "mu",
+    "russian": "ему"
+  },
+  {
+    "czech": "nás",
+    "russian": "нас"
+  },
+  {
+    "czech": "jim",
+    "russian": "их"
+  },
+  {
+    "czech": "můj",
+    "russian": "мой"
+  },
+  {
+    "czech": "vaše",
+    "russian": "твой"
+  },
+  {
+    "czech": "její",
+    "russian": "ее"
+  },
+  {
+    "czech": "své",
+    "russian": "его"
+  },
+  {
+    "czech": "náš",
+    "russian": "наш"
+  },
+  {
+    "czech": "jejich",
+    "russian": "их"
+  },
+  {
+    "czech": "těžit",
+    "russian": "мой"
+  },
+  {
+    "czech": "vaše",
+    "russian": "твой"
+  },
+  {
+    "czech": "jeho",
+    "russian": "его"
+  },
+  {
+    "czech": "její",
+    "russian": "ее"
+  },
+  {
+    "czech": "naše",
+    "russian": "наш"
+  },
+  {
+    "czech": "jejich",
+    "russian": "их"
+  },
+  {
+    "czech": "tento",
+    "russian": "этот"
+  },
+  {
+    "czech": "všechno",
+    "russian": "все"
+  },
+  {
+    "czech": "první",
+    "russian": "первый"
+  },
+  {
+    "czech": "druhý",
+    "russian": "второй"
+  },
+  {
+    "czech": "třetí",
+    "russian": "третий"
+  },
+  {
+    "czech": "další",
+    "russian": "следующий"
+  },
+  {
+    "czech": "poslední",
+    "russian": "последний"
+  },
+  {
+    "czech": "jeden",
+    "russian": "один"
+  },
+  {
+    "czech": "dva",
+    "russian": "два"
+  },
+  {
+    "czech": "tři",
+    "russian": "три"
+  },
+  {
+    "czech": "čtyři",
+    "russian": "четыре"
+  },
+  {
+    "czech": "Pět",
+    "russian": "пять"
+  },
+  {
+    "czech": "šest",
+    "russian": "шесть"
+  },
+  {
+    "czech": "sedm",
+    "russian": "Семь"
+  },
+  {
+    "czech": "osm",
+    "russian": "восемь"
+  },
+  {
+    "czech": "devět",
+    "russian": "девять"
+  },
+  {
+    "czech": "deset",
+    "russian": "десять"
+  },
+  {
+    "czech": "znovu",
+    "russian": "снова"
+  },
+  {
+    "czech": "vždy",
+    "russian": "всегда"
+  },
+  {
+    "czech": "nikdy",
+    "russian": "никогда"
+  },
+  {
+    "czech": "další",
+    "russian": "другой"
+  },
+  {
+    "czech": "jiný",
+    "russian": "другой"
+  },
+  {
+    "czech": "stejný",
+    "russian": "такой же"
+  },
+  {
+    "czech": "odlišný",
+    "russian": "другой"
+  },
+  {
+    "czech": "mnoho",
+    "russian": "много"
+  },
+  {
+    "czech": "a",
+    "russian": "и"
+  },
+  {
+    "czech": "na",
+    "russian": "к"
+  },
+  {
+    "czech": "v",
+    "russian": "в"
+  },
+  {
+    "czech": "je",
+    "russian": "является"
+  },
+  {
+    "czech": "že",
+    "russian": "что"
+  },
+  {
+    "czech": "byl",
+    "russian": "был"
+  },
+  {
+    "czech": "pro",
+    "russian": "для"
+  },
+  {
+    "czech": "na",
+    "russian": "на"
+  },
+  {
+    "czech": "jsou",
+    "russian": "являются"
+  },
+  {
+    "czech": "tak jako",
+    "russian": "как"
+  },
+  {
+    "czech": "s",
+    "russian": "с"
+  },
+  {
+    "czech": "na",
+    "russian": "в"
+  },
+  {
+    "czech": "být",
+    "russian": "быть"
+  },
+  {
+    "czech": "mít",
+    "russian": "иметь"
+  },
+  {
+    "czech": "z",
+    "russian": "от"
+  },
+  {
+    "czech": "nebo",
+    "russian": "или"
+  },
+  {
+    "czech": "měl",
+    "russian": "имел"
+  },
+  {
+    "czech": "podle",
+    "russian": "к"
+  },
+  {
+    "czech": "slovo",
+    "russian": "слово"
+  },
+  {
+    "czech": "ale",
+    "russian": "но"
+  },
+  {
+    "czech": "ne",
+    "russian": "нет"
+  },
+  {
+    "czech": "co",
+    "russian": "что"
+  },
+  {
+    "czech": "byli",
+    "russian": "были"
+  },
+  {
+    "czech": "když",
+    "russian": "когда"
+  },
+  {
+    "czech": "umět",
+    "russian": "может"
+  },
+  {
+    "czech": "řekl",
+    "russian": "сказал"
+  },
+  {
+    "czech": "tam",
+    "russian": "там"
+  },
+  {
+    "czech": "použití",
+    "russian": "использовать"
+  },
+  {
+    "czech": "nula",
+    "russian": "нуль"
+  },
+  {
+    "czech": "každý",
+    "russian": "каждый"
+  },
+  {
+    "czech": "který",
+    "russian": "который"
+  },
+  {
+    "czech": "dělat",
+    "russian": "делать"
+  },
+  {
+    "czech": "jak",
+    "russian": "как"
+  },
+  {
+    "czech": "-li",
+    "russian": "если"
+  },
+  {
+    "czech": "vůle",
+    "russian": "воля"
+  },
+  {
+    "czech": "nahoru",
+    "russian": "вверх"
+  },
+  {
+    "czech": "o",
+    "russian": "о"
+  },
+  {
+    "czech": "ven",
+    "russian": "вне"
+  },
+  {
+    "czech": "mnoho",
+    "russian": "много"
+  },
+  {
+    "czech": "pak",
+    "russian": "затем"
+  },
+  {
+    "czech": "tyto",
+    "russian": "эти"
+  },
+  {
+    "czech": "tak",
+    "russian": "так"
+  },
+  {
+    "czech": "nějaký",
+    "russian": "некоторый"
+  },
+  {
+    "czech": "bych",
+    "russian": "бы"
+  },
+  {
+    "czech": "udělat",
+    "russian": "делать"
+  },
+  {
+    "czech": "jako",
+    "russian": "нравиться"
+  },
+  {
+    "czech": "do",
+    "russian": "в"
+  },
+  {
+    "czech": "čas",
+    "russian": "время"
+  },
+  {
+    "czech": "má",
+    "russian": "имеет"
+  },
+  {
+    "czech": "Koukni se",
+    "russian": "смотреть"
+  },
+  {
+    "czech": "více",
+    "russian": "более"
+  },
+  {
+    "czech": "napsat",
+    "russian": "писать"
+  },
+  {
+    "czech": "jít",
+    "russian": "идти"
+  },
+  {
+    "czech": "vidět",
+    "russian": "видеть"
+  },
+  {
+    "czech": "číslo",
+    "russian": "число"
+  },
+  {
+    "czech": "ne",
+    "russian": "нет"
+  },
+  {
+    "czech": "cesta",
+    "russian": "способ"
+  },
+  {
+    "czech": "mohl",
+    "russian": "мог"
+  },
+  {
+    "czech": "lidé",
+    "russian": "люди"
+  },
+  {
+    "czech": "než",
+    "russian": "чем"
+  },
+  {
+    "czech": "voda",
+    "russian": "вода"
+  },
+  {
+    "czech": "byl",
+    "russian": "был"
+  },
+  {
+    "czech": "volání",
+    "russian": "вызов"
+  },
+  {
+    "czech": "szo",
+    "russian": "воз"
+  },
+  {
+    "czech": "olej",
+    "russian": "масло"
+  },
+  {
+    "czech": "Nyní",
+    "russian": "сейчас"
+  },
+  {
+    "czech": "nalézt",
+    "russian": "находить"
+  },
+  {
+    "czech": "dlouho",
+    "russian": "длинный"
+  },
+  {
+    "czech": "dolů",
+    "russian": "вниз"
+  },
+  {
+    "czech": "den",
+    "russian": "день"
+  },
+  {
+    "czech": "dělal",
+    "russian": "делал"
+  },
+  {
+    "czech": "dostat",
+    "russian": "получать"
+  },
+  {
+    "czech": "Přijít",
+    "russian": "приходить"
+  },
+  {
+    "czech": "vyrobeno",
+    "russian": "сделал"
+  },
+  {
+    "czech": "smět",
+    "russian": "может"
+  },
+  {
+    "czech": "část",
+    "russian": "часть"
+  },
+  {
+    "czech": "přes",
+    "russian": "над"
+  },
+  {
+    "czech": "říci",
+    "russian": "сказать"
+  },
+  {
+    "czech": "soubor",
+    "russian": "набор"
+  },
+  {
+    "czech": "Nový",
+    "russian": "новый"
+  },
+  {
+    "czech": "skvělý",
+    "russian": "большой"
+  },
+  {
+    "czech": "dát",
+    "russian": "помещать"
+  },
+  {
+    "czech": "zvuk",
+    "russian": "звук"
+  },
+  {
+    "czech": "kde",
+    "russian": "где"
+  },
+  {
+    "czech": "konec",
+    "russian": "конец"
+  },
+  {
+    "czech": "vzít",
+    "russian": "брать"
+  },
+  {
+    "czech": "Pomoc",
+    "russian": "помощь"
+  },
+  {
+    "czech": "dělá",
+    "russian": "делает"
+  },
+  {
+    "czech": "pouze",
+    "russian": "только"
+  },
+  {
+    "czech": "přes",
+    "russian": "через"
+  },
+  {
+    "czech": "málo",
+    "russian": "маленький"
+  },
+  {
+    "czech": "hodně",
+    "russian": "много"
+  },
+  {
+    "czech": "studna",
+    "russian": "хорошо"
+  },
+  {
+    "czech": "práce",
+    "russian": "работа"
+  },
+  {
+    "czech": "před",
+    "russian": "до"
+  },
+  {
+    "czech": "velký",
+    "russian": "большой"
+  },
+  {
+    "czech": "vědět",
+    "russian": "знать"
+  },
+  {
+    "czech": "čára",
+    "russian": "линия"
+  },
+  {
+    "czech": "musí",
+    "russian": "должен"
+  },
+  {
+    "czech": "místo",
+    "russian": "место"
+  },
+  {
+    "czech": "že jo",
+    "russian": "верно"
+  },
+  {
+    "czech": "velký",
+    "russian": "большой"
+  },
+  {
+    "czech": "rok",
+    "russian": "год"
+  },
+  {
+    "czech": "také",
+    "russian": "слишком"
+  },
+  {
+    "czech": "dokonce",
+    "russian": "даже"
+  },
+  {
+    "czech": "žít",
+    "russian": "жить"
+  },
+  {
+    "czech": "znamenat",
+    "russian": "иметь в виду"
+  },
+  {
+    "czech": "takový",
+    "russian": "такой"
+  },
+  {
+    "czech": "starý",
+    "russian": "старый"
+  },
+  {
+    "czech": "protože",
+    "russian": "потому что"
+  },
+  {
+    "czech": "zadní",
+    "russian": "назад"
+  },
+  {
+    "czech": "žádný",
+    "russian": "любой"
+  },
+  {
+    "czech": "otočit se",
+    "russian": "повернуть"
+  },
+  {
+    "czech": "dát",
+    "russian": "давать"
+  },
+  {
+    "czech": "tady",
+    "russian": "здесь"
+  },
+  {
+    "czech": "většina",
+    "russian": "большинство"
+  },
+  {
+    "czech": "sdělit",
+    "russian": "рассказывать"
+  },
+  {
+    "czech": "proč",
+    "russian": "почему"
+  },
+  {
+    "czech": "velmi",
+    "russian": "очень"
+  },
+  {
+    "czech": "chlapec",
+    "russian": "мальчик"
+  },
+  {
+    "czech": "dotázat se",
+    "russian": "просить"
+  },
+  {
+    "czech": "po",
+    "russian": "после"
+  },
+  {
+    "czech": "následovat",
+    "russian": "следовать"
+  },
+  {
+    "czech": "šel",
+    "russian": "шел"
+  },
+  {
+    "czech": "věc",
+    "russian": "вещь"
+  },
+  {
+    "czech": "přišel",
+    "russian": "пришел"
+  },
+  {
+    "czech": "muži",
+    "russian": "Мужчины"
+  },
+  {
+    "czech": "chtít",
+    "russian": "хотеть"
+  },
+  {
+    "czech": "číst",
+    "russian": "читать"
+  },
+  {
+    "czech": "prostě",
+    "russian": "только"
+  },
+  {
+    "czech": "ukázat",
+    "russian": "показывать"
+  },
+  {
+    "czech": "potřeba",
+    "russian": "нуждаться"
+  },
+  {
+    "czech": "název",
+    "russian": "имя"
+  },
+  {
+    "czech": "taky",
+    "russian": "также"
+  },
+  {
+    "czech": "přistát",
+    "russian": "земля"
+  },
+  {
+    "czech": "dobrý",
+    "russian": "хороший"
+  },
+  {
+    "czech": "kolem",
+    "russian": "вокруг"
+  },
+  {
+    "czech": "věta",
+    "russian": "предложение"
+  },
+  {
+    "czech": "formulář",
+    "russian": "форма"
+  },
+  {
+    "czech": "Domov",
+    "russian": "дом"
+  },
+  {
+    "czech": "muž",
+    "russian": "мужчина"
+  },
+  {
+    "czech": "myslet si",
+    "russian": "думать"
+  },
+  {
+    "czech": "malý",
+    "russian": "маленький"
+  },
+  {
+    "czech": "hýbat se",
+    "russian": "двигаться"
+  },
+  {
+    "czech": "Snaž se",
+    "russian": "пытаться"
+  },
+  {
+    "czech": "druh",
+    "russian": "добрый"
+  },
+  {
+    "czech": "ruka",
+    "russian": "рука"
+  },
+  {
+    "czech": "obrázek",
+    "russian": "картина"
+  },
+  {
+    "czech": "změna",
+    "russian": "изменять"
+  },
+  {
+    "czech": "vypnuto",
+    "russian": "выключенный"
+  },
+  {
+    "czech": "hrát si",
+    "russian": "играть"
+  },
+  {
+    "czech": "hláskovat",
+    "russian": "заклинание"
+  },
+  {
+    "czech": "vzduch",
+    "russian": "воздух"
+  },
+  {
+    "czech": "pryč",
+    "russian": "прочь"
+  },
+  {
+    "czech": "zvíře",
+    "russian": "животное"
+  },
+  {
+    "czech": "Dům",
+    "russian": "дом"
+  },
+  {
+    "czech": "směřovat",
+    "russian": "точка"
+  },
+  {
+    "czech": "strana",
+    "russian": "страница"
+  },
+  {
+    "czech": "dopis",
+    "russian": "письмо"
+  },
+  {
+    "czech": "matka",
+    "russian": "мать"
+  },
+  {
+    "czech": "Odpovědět",
+    "russian": "отвечать"
+  },
+  {
+    "czech": "nalezeno",
+    "russian": "найденный"
+  },
+  {
+    "czech": "studie",
+    "russian": "изучать"
+  },
+  {
+    "czech": "ještě pořád",
+    "russian": "все еще"
+  },
+  {
+    "czech": "Učit se",
+    "russian": "учиться"
+  },
+  {
+    "czech": "by měl",
+    "russian": "должен"
+  },
+  {
+    "czech": "Amerika",
+    "russian": "Америка"
+  },
+  {
+    "czech": "svět",
+    "russian": "мир"
+  },
+  {
+    "czech": "vysoký",
+    "russian": "высокий"
+  },
+  {
+    "czech": "každý",
+    "russian": "каждый"
+  },
+  {
+    "czech": "jedenáct",
+    "russian": "одиннадцать"
+  },
+  {
+    "czech": "dvanáct",
+    "russian": "двенадцать"
+  },
+  {
+    "czech": "13",
+    "russian": "тринадцать"
+  },
+  {
+    "czech": "čtrnáct",
+    "russian": "четырнадцать"
+  },
+  {
+    "czech": "patnáct",
+    "russian": "пятнадцать"
+  },
+  {
+    "czech": "šestnáct",
+    "russian": "шестнадцать"
+  },
+  {
+    "czech": "sedmnáct",
+    "russian": "семнадцать"
+  },
+  {
+    "czech": "osmnáct",
+    "russian": "восемнадцать"
+  },
+  {
+    "czech": "devatenáct",
+    "russian": "девятнадцать"
+  },
+  {
+    "czech": "dvacet",
+    "russian": "двадцать"
+  },
+  {
+    "czech": "u",
+    "russian": "около"
+  },
+  {
+    "czech": "přidat",
+    "russian": "добавлять"
+  },
+  {
+    "czech": "jídlo",
+    "russian": "еда"
+  },
+  {
+    "czech": "mezi",
+    "russian": "между"
+  },
+  {
+    "czech": "vlastní",
+    "russian": "собственный"
+  },
+  {
+    "czech": "níže",
+    "russian": "ниже"
+  },
+  {
+    "czech": "země",
+    "russian": "страна"
+  },
+  {
+    "czech": "rostlina",
+    "russian": "растение"
+  },
+  {
+    "czech": "škola",
+    "russian": "школа"
+  },
+  {
+    "czech": "otec",
+    "russian": "отец"
+  },
+  {
+    "czech": "držet",
+    "russian": "держать"
+  },
+  {
+    "czech": "strom",
+    "russian": "дерево"
+  },
+  {
+    "czech": "začít",
+    "russian": "начинать"
+  },
+  {
+    "czech": "město",
+    "russian": "город"
+  },
+  {
+    "czech": "Země",
+    "russian": "земля"
+  },
+  {
+    "czech": "oko",
+    "russian": "глаз"
+  },
+  {
+    "czech": "světlo",
+    "russian": "свет"
+  },
+  {
+    "czech": "myslel",
+    "russian": "мысль"
+  },
+  {
+    "czech": "hlava",
+    "russian": "голова"
+  },
+  {
+    "czech": "pod",
+    "russian": "под"
+  },
+  {
+    "czech": "příběh",
+    "russian": "история"
+  },
+  {
+    "czech": "viděl",
+    "russian": "пила"
+  },
+  {
+    "czech": "Důležité",
+    "russian": "важный"
+  },
+  {
+    "czech": "vlevo, odjet",
+    "russian": "левый"
+  },
+  {
+    "czech": "až do",
+    "russian": "до"
+  },
+  {
+    "czech": "ne",
+    "russian": "не"
+  },
+  {
+    "czech": "děti",
+    "russian": "дети"
+  },
+  {
+    "czech": "málo",
+    "russian": "немного"
+  },
+  {
+    "czech": "boční",
+    "russian": "сторона"
+  },
+  {
+    "czech": "zatímco",
+    "russian": "пока"
+  },
+  {
+    "czech": "chodidla",
+    "russian": "ноги"
+  },
+  {
+    "czech": "podél",
+    "russian": "вдоль"
+  },
+  {
+    "czech": "auto",
+    "russian": "машина"
+  },
+  {
+    "czech": "mohl",
+    "russian": "мощь"
+  },
+  {
+    "czech": "míle",
+    "russian": "миля"
+  },
+  {
+    "czech": "zavřít",
+    "russian": "закрывать"
+  },
+  {
+    "czech": "noc",
+    "russian": "ночь"
+  },
+  {
+    "czech": "něco",
+    "russian": "что-нибудь"
+  },
+  {
+    "czech": "Procházka",
+    "russian": "ходить"
+  },
+  {
+    "czech": "zdát se",
+    "russian": "казаться"
+  },
+  {
+    "czech": "bílý",
+    "russian": "белый"
+  },
+  {
+    "czech": "moře",
+    "russian": "море"
+  },
+  {
+    "czech": "tvrdý",
+    "russian": "жесткий"
+  },
+  {
+    "czech": "začal",
+    "russian": "начал"
+  },
+  {
+    "czech": "otevřeno",
+    "russian": "открыть"
+  },
+  {
+    "czech": "růst",
+    "russian": "расти"
+  },
+  {
+    "czech": "příklad",
+    "russian": "пример"
+  },
+  {
+    "czech": "vzal",
+    "russian": "взял"
+  },
+  {
+    "czech": "začít",
+    "russian": "начинать"
+  },
+  {
+    "czech": "řeka",
+    "russian": "река"
+  },
+  {
+    "czech": "život",
+    "russian": "жизнь"
+  },
+  {
+    "czech": "nést",
+    "russian": "нести"
+  },
+  {
+    "czech": "těch",
+    "russian": "те"
+  },
+  {
+    "czech": "Stát",
+    "russian": "состояние"
+  },
+  {
+    "czech": "oba",
+    "russian": "оба"
+  },
+  {
+    "czech": "jednou",
+    "russian": "один раз"
+  },
+  {
+    "czech": "papír",
+    "russian": "бумага"
+  },
+  {
+    "czech": "rezervovat",
+    "russian": "книга"
+  },
+  {
+    "czech": "spolu",
+    "russian": "вместе"
+  },
+  {
+    "czech": "slyšet",
+    "russian": "слышать"
+  },
+  {
+    "czech": "dostal",
+    "russian": "получил"
+  },
+  {
+    "czech": "zastavit",
+    "russian": "останавливаться"
+  },
+  {
+    "czech": "skupina",
+    "russian": "группа"
+  },
+  {
+    "czech": "bez",
+    "russian": "без"
+  },
+  {
+    "czech": "často",
+    "russian": "часто"
+  },
+  {
+    "czech": "běh",
+    "russian": "бегать"
+  },
+  {
+    "czech": "později",
+    "russian": "позже"
+  },
+  {
+    "czech": "slečna, minout",
+    "russian": "скучать"
+  },
+  {
+    "czech": "nápad",
+    "russian": "идея"
+  },
+  {
+    "czech": "dost",
+    "russian": "достаточно"
+  },
+  {
+    "czech": "jíst",
+    "russian": "есть"
+  },
+  {
+    "czech": "tvář",
+    "russian": "лицо"
+  },
+  {
+    "czech": "hodinky",
+    "russian": "смотреть"
+  },
+  {
+    "czech": "daleko",
+    "russian": "далеко"
+  },
+  {
+    "czech": "indický",
+    "russian": "Индийский"
+  },
+  {
+    "czech": "opravdu",
+    "russian": "Действительно"
+  },
+  {
+    "czech": "téměř",
+    "russian": "почти"
+  },
+  {
+    "czech": "nechat",
+    "russian": "позволять"
+  },
+  {
+    "czech": "výše",
+    "russian": "выше"
+  },
+  {
+    "czech": "dívka",
+    "russian": "девочка"
+  },
+  {
+    "czech": "někdy",
+    "russian": "иногда"
+  },
+  {
+    "czech": "hora",
+    "russian": "гора"
+  },
+  {
+    "czech": "střih",
+    "russian": "резать"
+  },
+  {
+    "czech": "Mladá",
+    "russian": "молодой"
+  },
+  {
+    "czech": "mluvit",
+    "russian": "разговаривать"
+  },
+  {
+    "czech": "již brzy",
+    "russian": "скоро"
+  },
+  {
+    "czech": "seznam",
+    "russian": "список"
+  },
+  {
+    "czech": "píseň",
+    "russian": "песня"
+  },
+  {
+    "czech": "bytost",
+    "russian": "существование"
+  },
+  {
+    "czech": "odejít",
+    "russian": "оставлять"
+  },
+  {
+    "czech": "rodina",
+    "russian": "семья"
+  },
+  {
+    "czech": "své",
+    "russian": "его"
+  },
+  {
+    "czech": "tělo",
+    "russian": "тело"
+  },
+  {
+    "czech": "hudba",
+    "russian": "музыка"
+  },
+  {
+    "czech": "barva",
+    "russian": "цвет"
+  },
+  {
+    "czech": "vydržet",
+    "russian": "стоять"
+  },
+  {
+    "czech": "slunce",
+    "russian": "солнце"
+  },
+  {
+    "czech": "otázka",
+    "russian": "вопрос"
+  },
+  {
+    "czech": "Ryba",
+    "russian": "рыба"
+  },
+  {
+    "czech": "plocha",
+    "russian": "область"
+  },
+  {
+    "czech": "označit",
+    "russian": "отметка"
+  },
+  {
+    "czech": "Pes",
+    "russian": "собака"
+  },
+  {
+    "czech": "kůň",
+    "russian": "лошадь"
+  },
+  {
+    "czech": "ptactvo",
+    "russian": "птицы"
+  },
+  {
+    "czech": "problém",
+    "russian": "проблема"
+  },
+  {
+    "czech": "kompletní",
+    "russian": "полный"
+  },
+  {
+    "czech": "pokoj, místnost",
+    "russian": "комната"
+  },
+  {
+    "czech": "věděl",
+    "russian": "знал"
+  },
+  {
+    "czech": "od té doby",
+    "russian": "с"
+  },
+  {
+    "czech": "vůbec",
+    "russian": "всегда"
+  },
+  {
+    "czech": "kus",
+    "russian": "кусок"
+  },
+  {
+    "czech": "řekl",
+    "russian": "сказал"
+  },
+  {
+    "czech": "obvykle",
+    "russian": "обычно"
+  },
+  {
+    "czech": "ne",
+    "russian": "не сделал"
+  },
+  {
+    "czech": "přátelé",
+    "russian": "друзья"
+  },
+  {
+    "czech": "snadný",
+    "russian": "легкий"
+  },
+  {
+    "czech": "slyšeli",
+    "russian": "слышал"
+  },
+  {
+    "czech": "objednat",
+    "russian": "заказ"
+  },
+  {
+    "czech": "Červené",
+    "russian": "красный"
+  },
+  {
+    "czech": "dveře",
+    "russian": "дверь"
+  },
+  {
+    "czech": "Tak určitě",
+    "russian": "конечно"
+  },
+  {
+    "czech": "stát se",
+    "russian": "становиться"
+  },
+  {
+    "czech": "horní",
+    "russian": "вершина"
+  },
+  {
+    "czech": "loď",
+    "russian": "корабль"
+  },
+  {
+    "czech": "přes",
+    "russian": "через"
+  },
+  {
+    "czech": "dnes",
+    "russian": "сегодня"
+  },
+  {
+    "czech": "během",
+    "russian": "в течение"
+  },
+  {
+    "czech": "krátký",
+    "russian": "короткий"
+  },
+  {
+    "czech": "lepší",
+    "russian": "лучше"
+  },
+  {
+    "czech": "nejlepší",
+    "russian": "лучший"
+  },
+  {
+    "czech": "nicméně",
+    "russian": "однако"
+  },
+  {
+    "czech": "nízký",
+    "russian": "низкий"
+  },
+  {
+    "czech": "hodin",
+    "russian": "часы"
+  },
+  {
+    "czech": "Černá",
+    "russian": "черный"
+  },
+  {
+    "czech": "produkty",
+    "russian": "продукты"
+  },
+  {
+    "czech": "Stalo",
+    "russian": "случилось"
+  },
+  {
+    "czech": "Celý",
+    "russian": "весь"
+  },
+  {
+    "czech": "opatření",
+    "russian": "мера"
+  },
+  {
+    "czech": "Pamatuj si",
+    "russian": "помнить"
+  },
+  {
+    "czech": "brzy",
+    "russian": "рано"
+  },
+  {
+    "czech": "vlny",
+    "russian": "волны"
+  },
+  {
+    "czech": "dosaženo",
+    "russian": "достиг"
+  },
+  {
+    "czech": "Hotovo",
+    "russian": "сделанный"
+  },
+  {
+    "czech": "Angličtina",
+    "russian": "Английский"
+  },
+  {
+    "czech": "silnice",
+    "russian": "дорога"
+  },
+  {
+    "czech": "Stůj",
+    "russian": "остановка"
+  },
+  {
+    "czech": "létat",
+    "russian": "летать"
+  },
+  {
+    "czech": "dal",
+    "russian": "отдал"
+  },
+  {
+    "czech": "krabice",
+    "russian": "коробка"
+  },
+  {
+    "czech": "Konečně",
+    "russian": "окончательно"
+  },
+  {
+    "czech": "Počkejte",
+    "russian": "ждать"
+  },
+  {
+    "czech": "opravit",
+    "russian": "правильный"
+  },
+  {
+    "czech": "Ach",
+    "russian": "ой"
+  },
+  {
+    "czech": "rychle",
+    "russian": "быстро"
+  },
+  {
+    "czech": "osoba",
+    "russian": "человек"
+  },
+  {
+    "czech": "stal se",
+    "russian": "стал"
+  },
+  {
+    "czech": "zobrazeno",
+    "russian": "показано"
+  },
+  {
+    "czech": "minut",
+    "russian": "минуты"
+  },
+  {
+    "czech": "silný",
+    "russian": "сильный"
+  },
+  {
+    "czech": "sloveso",
+    "russian": "глагол"
+  },
+  {
+    "czech": "hvězdy",
+    "russian": "звезды"
+  },
+  {
+    "czech": "přední",
+    "russian": "передний"
+  },
+  {
+    "czech": "cítit",
+    "russian": "чувствовать"
+  },
+  {
+    "czech": "skutečnost",
+    "russian": "факт"
+  },
+  {
+    "czech": "palce",
+    "russian": "дюймы"
+  },
+  {
+    "czech": "ulice",
+    "russian": "улица"
+  },
+  {
+    "czech": "rozhodl",
+    "russian": "решенный"
+  },
+  {
+    "czech": "obsahovat",
+    "russian": "содержать"
+  },
+  {
+    "czech": "chod",
+    "russian": "курс"
+  },
+  {
+    "czech": "povrch",
+    "russian": "поверхность"
+  },
+  {
+    "czech": "vyrobit",
+    "russian": "производить"
+  },
+  {
+    "czech": "budova",
+    "russian": "здание"
+  },
+  {
+    "czech": "oceán",
+    "russian": "океан"
+  },
+  {
+    "czech": "třída",
+    "russian": "сорт"
+  },
+  {
+    "czech": "Poznámka",
+    "russian": "примечание"
+  },
+  {
+    "czech": "nic",
+    "russian": "ничего"
+  },
+  {
+    "czech": "odpočinek",
+    "russian": "отдых"
+  },
+  {
+    "czech": "opatrně",
+    "russian": "осторожно"
+  },
+  {
+    "czech": "vědci",
+    "russian": "ученые"
+  },
+  {
+    "czech": "uvnitř",
+    "russian": "внутри"
+  },
+  {
+    "czech": "kola",
+    "russian": "колеса"
+  },
+  {
+    "czech": "pobyt",
+    "russian": "оставаться"
+  },
+  {
+    "czech": "zelená",
+    "russian": "зеленый"
+  },
+  {
+    "czech": "známý",
+    "russian": "известен"
+  },
+  {
+    "czech": "ostrov",
+    "russian": "остров"
+  },
+  {
+    "czech": "týden",
+    "russian": "неделя"
+  },
+  {
+    "czech": "méně",
+    "russian": "меньше"
+  },
+  {
+    "czech": "stroj",
+    "russian": "машина"
+  },
+  {
+    "czech": "základna",
+    "russian": "база"
+  },
+  {
+    "czech": "před",
+    "russian": "назад"
+  },
+  {
+    "czech": "stál",
+    "russian": "стоял"
+  },
+  {
+    "czech": "letadlo",
+    "russian": "самолет"
+  },
+  {
+    "czech": "Systém",
+    "russian": "система"
+  },
+  {
+    "czech": "za",
+    "russian": "позади"
+  },
+  {
+    "czech": "běžel",
+    "russian": "побежал"
+  },
+  {
+    "czech": "kolo",
+    "russian": "круглый"
+  },
+  {
+    "czech": "loď",
+    "russian": "лодка"
+  },
+  {
+    "czech": "hra",
+    "russian": "игра"
+  },
+  {
+    "czech": "platnost",
+    "russian": "сила"
+  },
+  {
+    "czech": "přinesl",
+    "russian": "принес"
+  },
+  {
+    "czech": "rozumět",
+    "russian": "понимать"
+  },
+  {
+    "czech": "teplý",
+    "russian": "теплый"
+  },
+  {
+    "czech": "běžný",
+    "russian": "общий"
+  },
+  {
+    "czech": "přinést",
+    "russian": "приносить"
+  },
+  {
+    "czech": "vysvětlit",
+    "russian": "объяснять"
+  },
+  {
+    "czech": "schnout",
+    "russian": "сухой"
+  },
+  {
+    "czech": "ačkoli",
+    "russian": "хотя"
+  },
+  {
+    "czech": "Jazyk",
+    "russian": "язык"
+  },
+  {
+    "czech": "tvar",
+    "russian": "форма"
+  },
+  {
+    "czech": "hluboký",
+    "russian": "глубокий"
+  },
+  {
+    "czech": "tisíce",
+    "russian": "тысячи"
+  },
+  {
+    "czech": "Ano",
+    "russian": "да"
+  },
+  {
+    "czech": "Průhledná",
+    "russian": "прозрачный"
+  },
+  {
+    "czech": "rovnice",
+    "russian": "уравнение"
+  },
+  {
+    "czech": "dosud",
+    "russian": "еще"
+  },
+  {
+    "czech": "vláda",
+    "russian": "правительство"
+  },
+  {
+    "czech": "naplněné",
+    "russian": "заполненный"
+  },
+  {
+    "czech": "teplo",
+    "russian": "нагревать"
+  },
+  {
+    "czech": "plný",
+    "russian": "полный"
+  },
+  {
+    "czech": "horký",
+    "russian": "горячий"
+  },
+  {
+    "czech": "šek",
+    "russian": "проверять"
+  },
+  {
+    "czech": "objekt",
+    "russian": "объект"
+  },
+  {
+    "czech": "dopoledne",
+    "russian": "являюсь"
+  },
+  {
+    "czech": "pravidlo",
+    "russian": "правило"
+  },
+  {
+    "czech": "mezi",
+    "russian": "среди"
+  },
+  {
+    "czech": "podstatné jméno",
+    "russian": "существительное"
+  },
+  {
+    "czech": "Napájení",
+    "russian": "власть"
+  },
+  {
+    "czech": "nemůže",
+    "russian": "не могу"
+  },
+  {
+    "czech": "schopný",
+    "russian": "способный"
+  },
+  {
+    "czech": "velikost",
+    "russian": "размер"
+  },
+  {
+    "czech": "temný",
+    "russian": "темный"
+  },
+  {
+    "czech": "míč",
+    "russian": "мяч"
+  },
+  {
+    "czech": "materiál",
+    "russian": "материал"
+  },
+  {
+    "czech": "speciální",
+    "russian": "особенный"
+  },
+  {
+    "czech": "těžký",
+    "russian": "тяжелый"
+  },
+  {
+    "czech": "pokuta",
+    "russian": "отлично"
+  },
+  {
+    "czech": "pár",
+    "russian": "пара"
+  },
+  {
+    "czech": "kruh",
+    "russian": "круг"
+  },
+  {
+    "czech": "zahrnout",
+    "russian": "включать"
+  },
+  {
+    "czech": "postavený",
+    "russian": "построен"
+  },
+  {
+    "czech": "nemůže",
+    "russian": "не мочь"
+  },
+  {
+    "czech": "hmota",
+    "russian": "иметь значение"
+  },
+  {
+    "czech": "náměstí",
+    "russian": "квадрат"
+  },
+  {
+    "czech": "slabiky",
+    "russian": "слоги"
+  },
+  {
+    "czech": "možná",
+    "russian": "возможно"
+  },
+  {
+    "czech": "účtovat",
+    "russian": "счет"
+  },
+  {
+    "czech": "cítil",
+    "russian": "чувствовал себя"
+  },
+  {
+    "czech": "Najednou",
+    "russian": "внезапно"
+  },
+  {
+    "czech": "test",
+    "russian": "тест"
+  },
+  {
+    "czech": "směr",
+    "russian": "направление"
+  },
+  {
+    "czech": "centrum",
+    "russian": "центр"
+  },
+  {
+    "czech": "farmáři",
+    "russian": "фермеры"
+  },
+  {
+    "czech": "připraven",
+    "russian": "готовый"
+  },
+  {
+    "czech": "cokoliv",
+    "russian": "что-либо"
+  },
+  {
+    "czech": "rozdělený",
+    "russian": "разделенный"
+  },
+  {
+    "czech": "Všeobecné",
+    "russian": "общий"
+  },
+  {
+    "czech": "energie",
+    "russian": "энергия"
+  },
+  {
+    "czech": "předmět",
+    "russian": "предмет"
+  },
+  {
+    "czech": "Evropa",
+    "russian": "Европа"
+  },
+  {
+    "czech": "měsíc",
+    "russian": "луна"
+  },
+  {
+    "czech": "kraj",
+    "russian": "область"
+  },
+  {
+    "czech": "vrátit se",
+    "russian": "возвращаться"
+  },
+  {
+    "czech": "věřit",
+    "russian": "полагать"
+  },
+  {
+    "czech": "tanec",
+    "russian": "танцевать"
+  },
+  {
+    "czech": "členů",
+    "russian": "члены"
+  },
+  {
+    "czech": "vybral",
+    "russian": "выбрал"
+  },
+  {
+    "czech": "jednoduchý",
+    "russian": "простой"
+  },
+  {
+    "czech": "buňky",
+    "russian": "клетки"
+  },
+  {
+    "czech": "malovat",
+    "russian": "краска"
+  },
+  {
+    "czech": "mysl",
+    "russian": "разум"
+  },
+  {
+    "czech": "milovat",
+    "russian": "любовь"
+  },
+  {
+    "czech": "způsobit",
+    "russian": "причина"
+  },
+  {
+    "czech": "déšť",
+    "russian": "дождь"
+  },
+  {
+    "czech": "cvičení",
+    "russian": "упражнение"
+  },
+  {
+    "czech": "vejce",
+    "russian": "яйца"
+  },
+  {
+    "czech": "vlak",
+    "russian": "тренироваться"
+  },
+  {
+    "czech": "modrý",
+    "russian": "синий"
+  },
+  {
+    "czech": "přání",
+    "russian": "желание"
+  },
+  {
+    "czech": "pokles",
+    "russian": "уронить"
+  },
+  {
+    "czech": "rozvinutý",
+    "russian": "развитый"
+  },
+  {
+    "czech": "okno",
+    "russian": "окно"
+  },
+  {
+    "czech": "rozdíl",
+    "russian": "разница"
+  },
+  {
+    "czech": "vzdálenost",
+    "russian": "расстояние"
+  },
+  {
+    "czech": "srdce",
+    "russian": "сердце"
+  },
+  {
+    "czech": "sedět",
+    "russian": "сидеть"
+  },
+  {
+    "czech": "součet",
+    "russian": "сумма"
+  },
+  {
+    "czech": "léto",
+    "russian": "лето"
+  },
+  {
+    "czech": "stěna",
+    "russian": "стена"
+  },
+  {
+    "czech": "les",
+    "russian": "лес"
+  },
+  {
+    "czech": "pravděpodobně",
+    "russian": "вероятно"
+  },
+  {
+    "czech": "nohy",
+    "russian": "ноги"
+  },
+  {
+    "czech": "seděl",
+    "russian": "Суббота"
+  },
+  {
+    "czech": "hlavní",
+    "russian": "основной"
+  },
+  {
+    "czech": "zima",
+    "russian": "зима"
+  },
+  {
+    "czech": "široký",
+    "russian": "широкий"
+  },
+  {
+    "czech": "psaný",
+    "russian": "написано"
+  },
+  {
+    "czech": "délka",
+    "russian": "длина"
+  },
+  {
+    "czech": "důvod",
+    "russian": "причина"
+  },
+  {
+    "czech": "zachováno",
+    "russian": "хранится"
+  },
+  {
+    "czech": "zájem",
+    "russian": "интерес"
+  },
+  {
+    "czech": "zbraně",
+    "russian": "оружие"
+  },
+  {
+    "czech": "bratr",
+    "russian": "брат"
+  },
+  {
+    "czech": "závod",
+    "russian": "раса"
+  },
+  {
+    "czech": "současnost, dárek",
+    "russian": "подарок"
+  },
+  {
+    "czech": "Krásná",
+    "russian": "красивый"
+  },
+  {
+    "czech": "obchod",
+    "russian": "магазин"
+  },
+  {
+    "czech": "práce",
+    "russian": "работа"
+  },
+  {
+    "czech": "okraj",
+    "russian": "край"
+  },
+  {
+    "czech": "minulost",
+    "russian": "прошлое"
+  },
+  {
+    "czech": "podepsat",
+    "russian": "знак"
+  },
+  {
+    "czech": "záznam",
+    "russian": "записывать"
+  },
+  {
+    "czech": "hotovo",
+    "russian": "законченный"
+  },
+  {
+    "czech": "objevil",
+    "russian": "обнаруженный"
+  },
+  {
+    "czech": "divoký",
+    "russian": "дикий"
+  },
+  {
+    "czech": "šťastný",
+    "russian": "счастливый"
+  },
+  {
+    "czech": "vedle",
+    "russian": "рядом"
+  },
+  {
+    "czech": "pryč",
+    "russian": "ушел"
+  },
+  {
+    "czech": "nebe",
+    "russian": "небо"
+  },
+  {
+    "czech": "sklenka",
+    "russian": "стекло"
+  },
+  {
+    "czech": "milión",
+    "russian": "миллион"
+  },
+  {
+    "czech": "Západ",
+    "russian": "запад"
+  },
+  {
+    "czech": "položit",
+    "russian": "класть"
+  },
+  {
+    "czech": "počasí",
+    "russian": "погода"
+  },
+  {
+    "czech": "vykořenit",
+    "russian": "корень"
+  },
+  {
+    "czech": "nástroje",
+    "russian": "инструменты"
+  },
+  {
+    "czech": "setkat",
+    "russian": "встретиться"
+  },
+  {
+    "czech": "měsíce",
+    "russian": "месяцы"
+  },
+  {
+    "czech": "odstavec",
+    "russian": "параграф"
+  },
+  {
+    "czech": "zvednutý",
+    "russian": "поднятый"
+  },
+  {
+    "czech": "zastupovat",
+    "russian": "представлять"
+  },
+  {
+    "czech": "měkký",
+    "russian": "мягкий"
+  },
+  {
+    "czech": "zda",
+    "russian": "ли"
+  },
+  {
+    "czech": "oblečení",
+    "russian": "одежда"
+  },
+  {
+    "czech": "květiny",
+    "russian": "цветы"
+  },
+  {
+    "czech": "musí",
+    "russian": "должен"
+  },
+  {
+    "czech": "učitel",
+    "russian": "учитель"
+  },
+  {
+    "czech": "držený",
+    "russian": "держал"
+  },
+  {
+    "czech": "popsat",
+    "russian": "описывать"
+  },
+  {
+    "czech": "řídit",
+    "russian": "водить машину"
+  },
+  {
+    "czech": "přejít",
+    "russian": "крест"
+  },
+  {
+    "czech": "mluvit",
+    "russian": "говорить"
+  },
+  {
+    "czech": "řešit",
+    "russian": "решать"
+  },
+  {
+    "czech": "objevit",
+    "russian": "появляться"
+  },
+  {
+    "czech": "kov",
+    "russian": "металл"
+  },
+  {
+    "czech": "syn",
+    "russian": "сын"
+  },
+  {
+    "czech": "buď",
+    "russian": "или"
+  },
+  {
+    "czech": "led",
+    "russian": "лед"
+  },
+  {
+    "czech": "spát",
+    "russian": "спать"
+  },
+  {
+    "czech": "vesnice",
+    "russian": "деревня"
+  },
+  {
+    "czech": "faktory",
+    "russian": "факторы"
+  },
+  {
+    "czech": "výsledek",
+    "russian": "результат"
+  },
+  {
+    "czech": "skočil",
+    "russian": "прыгнул"
+  },
+  {
+    "czech": "sníh",
+    "russian": "снег"
+  },
+  {
+    "czech": "jezdit",
+    "russian": "поездка"
+  },
+  {
+    "czech": "péče",
+    "russian": "Забота"
+  },
+  {
+    "czech": "podlaha",
+    "russian": "пол"
+  },
+  {
+    "czech": "kopec",
+    "russian": "холм"
+  },
+  {
+    "czech": "tlačil",
+    "russian": "толкнул"
+  },
+  {
+    "czech": "dítě",
+    "russian": "малыш"
+  },
+  {
+    "czech": "Koupit",
+    "russian": "купить"
+  },
+  {
+    "czech": "století",
+    "russian": "век"
+  },
+  {
+    "czech": "mimo",
+    "russian": "снаружи"
+  },
+  {
+    "czech": "všechno",
+    "russian": "все"
+  },
+  {
+    "czech": "vysoký",
+    "russian": "высокий"
+  },
+  {
+    "czech": "již",
+    "russian": "уже"
+  },
+  {
+    "czech": "namísto",
+    "russian": "вместо"
+  },
+  {
+    "czech": "fráze",
+    "russian": "фраза"
+  },
+  {
+    "czech": "půda",
+    "russian": "земля"
+  },
+  {
+    "czech": "postel",
+    "russian": "кровать"
+  },
+  {
+    "czech": "kopírovat",
+    "russian": "копировать"
+  },
+  {
+    "czech": "volný, uvolnit",
+    "russian": "бесплатно"
+  },
+  {
+    "czech": "naděje",
+    "russian": "надеяться"
+  },
+  {
+    "czech": "jaro",
+    "russian": "весна"
+  },
+  {
+    "czech": "pouzdro",
+    "russian": "случай"
+  },
+  {
+    "czech": "zasmál se",
+    "russian": "рассмеялся"
+  },
+  {
+    "czech": "národ",
+    "russian": "нация"
+  },
+  {
+    "czech": "docela",
+    "russian": "довольно"
+  },
+  {
+    "czech": "typ",
+    "russian": "тип"
+  },
+  {
+    "czech": "oni sami",
+    "russian": "сами себя"
+  },
+  {
+    "czech": "teplota",
+    "russian": "температура"
+  },
+  {
+    "czech": "Jasný",
+    "russian": "яркий"
+  },
+  {
+    "czech": "Vést",
+    "russian": "вести"
+  },
+  {
+    "czech": "každý",
+    "russian": "каждый"
+  },
+  {
+    "czech": "metoda",
+    "russian": "метод"
+  },
+  {
+    "czech": "sekce",
+    "russian": "раздел"
+  },
+  {
+    "czech": "jezero",
+    "russian": "озеро"
+  },
+  {
+    "czech": "souhláska",
+    "russian": "согласный"
+  },
+  {
+    "czech": "v rámci",
+    "russian": "в пределах"
+  },
+  {
+    "czech": "slovník",
+    "russian": "словарь"
+  },
+  {
+    "czech": "vlasy",
+    "russian": "волосы"
+  },
+  {
+    "czech": "stáří",
+    "russian": "возраст"
+  },
+  {
+    "czech": "množství",
+    "russian": "количество"
+  },
+  {
+    "czech": "měřítko",
+    "russian": "шкала"
+  },
+  {
+    "czech": "liber",
+    "russian": "фунтов стерлингов"
+  },
+  {
+    "czech": "Ačkoli",
+    "russian": "хотя"
+  },
+  {
+    "czech": "za",
+    "russian": "за"
+  },
+  {
+    "czech": "zlomený",
+    "russian": "сломанный"
+  },
+  {
+    "czech": "moment",
+    "russian": "момент"
+  },
+  {
+    "czech": "drobný",
+    "russian": "крошечный"
+  },
+  {
+    "czech": "možný",
+    "russian": "возможный"
+  },
+  {
+    "czech": "zlato",
+    "russian": "золото"
+  },
+  {
+    "czech": "mléko",
+    "russian": "молоко"
+  },
+  {
+    "czech": "klid",
+    "russian": "тихий"
+  },
+  {
+    "czech": "přírodní",
+    "russian": "естественный"
+  },
+  {
+    "czech": "hodně",
+    "russian": "много"
+  },
+  {
+    "czech": "kámen",
+    "russian": "камень"
+  },
+  {
+    "czech": "akt",
+    "russian": "действовать"
+  },
+  {
+    "czech": "stavět",
+    "russian": "строить"
+  },
+  {
+    "czech": "střední",
+    "russian": "середина"
+  },
+  {
+    "czech": "Rychlost",
+    "russian": "скорость"
+  },
+  {
+    "czech": "počet",
+    "russian": "считать"
+  },
+  {
+    "czech": "kočka",
+    "russian": "кот"
+  },
+  {
+    "czech": "někdo",
+    "russian": "кто-то"
+  },
+  {
+    "czech": "plachta",
+    "russian": "плыть"
+  },
+  {
+    "czech": "válcované",
+    "russian": "свернутый"
+  },
+  {
+    "czech": "medvěd",
+    "russian": "медведь"
+  },
+  {
+    "czech": "divit se",
+    "russian": "удивляться"
+  },
+  {
+    "czech": "usmál se",
+    "russian": "улыбнулся"
+  },
+  {
+    "czech": "úhel",
+    "russian": "угол"
+  },
+  {
+    "czech": "zlomek",
+    "russian": "доля"
+  },
+  {
+    "czech": "Afrika",
+    "russian": "Африка"
+  },
+  {
+    "czech": "zabil",
+    "russian": "убит"
+  },
+  {
+    "czech": "melodie",
+    "russian": "мелодия"
+  },
+  {
+    "czech": "dno",
+    "russian": "нижний"
+  },
+  {
+    "czech": "výlet",
+    "russian": "путешествие"
+  },
+  {
+    "czech": "otvor",
+    "russian": "дыра"
+  },
+  {
+    "czech": "chudý",
+    "russian": "бедный"
+  },
+  {
+    "czech": "Pojďme",
+    "russian": "Давайте"
+  },
+  {
+    "czech": "boj",
+    "russian": "драться"
+  },
+  {
+    "czech": "překvapení",
+    "russian": "сюрприз"
+  },
+  {
+    "czech": "francouzština",
+    "russian": "Французский"
+  },
+  {
+    "czech": "zemřel",
+    "russian": "умер"
+  },
+  {
+    "czech": "porazit",
+    "russian": "бить"
+  },
+  {
+    "czech": "přesně",
+    "russian": "точно"
+  },
+  {
+    "czech": "zůstat",
+    "russian": "оставаться"
+  },
+  {
+    "czech": "šaty",
+    "russian": "одеваться"
+  },
+  {
+    "czech": "žehlička",
+    "russian": "железо"
+  },
+  {
+    "czech": "nemohl",
+    "russian": "не мог"
+  },
+  {
+    "czech": "prsty",
+    "russian": "пальцы"
+  },
+  {
+    "czech": "řádek",
+    "russian": "ряд"
+  },
+  {
+    "czech": "nejméně",
+    "russian": "наименее"
+  },
+  {
+    "czech": "chytit",
+    "russian": "ловить"
+  },
+  {
+    "czech": "vylezl",
+    "russian": "поднялся"
+  },
+  {
+    "czech": "napsal",
+    "russian": "написал"
+  },
+  {
+    "czech": "vykřikl",
+    "russian": "кричал"
+  },
+  {
+    "czech": "pokračoval",
+    "russian": "продолжение"
+  },
+  {
+    "czech": "sám",
+    "russian": "сам"
+  },
+  {
+    "czech": "jiný",
+    "russian": "еще"
+  },
+  {
+    "czech": "pláně",
+    "russian": "равнины"
+  },
+  {
+    "czech": "plyn",
+    "russian": "газ"
+  },
+  {
+    "czech": "Anglie",
+    "russian": "Англия"
+  },
+  {
+    "czech": "hořící",
+    "russian": "горящий"
+  },
+  {
+    "czech": "design",
+    "russian": "дизайн"
+  },
+  {
+    "czech": "se připojil",
+    "russian": "присоединился"
+  },
+  {
+    "czech": "chodidlo",
+    "russian": "ступня"
+  },
+  {
+    "czech": "zákon",
+    "russian": "закон"
+  },
+  {
+    "czech": "uši",
+    "russian": "уши"
+  },
+  {
+    "czech": "tráva",
+    "russian": "трава"
+  },
+  {
+    "czech": "ty jsi",
+    "russian": "Вы"
+  },
+  {
+    "czech": "rostl",
+    "russian": "вырос"
+  },
+  {
+    "czech": "kůže",
+    "russian": "кожа"
+  },
+  {
+    "czech": "údolí",
+    "russian": "долина"
+  },
+  {
+    "czech": "centů",
+    "russian": "центы"
+  },
+  {
+    "czech": "klíč",
+    "russian": "ключ"
+  },
+  {
+    "czech": "prezident",
+    "russian": "президент"
+  },
+  {
+    "czech": "hnědý",
+    "russian": "коричневый"
+  },
+  {
+    "czech": "problémy",
+    "russian": "беда"
+  },
+  {
+    "czech": "chladný",
+    "russian": "прохладный"
+  },
+  {
+    "czech": "mrak",
+    "russian": "облако"
+  },
+  {
+    "czech": "ztracený",
+    "russian": "потерянный"
+  },
+  {
+    "czech": "odesláno",
+    "russian": "отправил"
+  },
+  {
+    "czech": "symboly",
+    "russian": "символы"
+  },
+  {
+    "czech": "mít na sobě",
+    "russian": "носить"
+  },
+  {
+    "czech": "špatný",
+    "russian": "плохой"
+  },
+  {
+    "czech": "Uložit",
+    "russian": "сохранять"
+  },
+  {
+    "czech": "experiment",
+    "russian": "эксперимент"
+  },
+  {
+    "czech": "motor",
+    "russian": "двигатель"
+  },
+  {
+    "czech": "sama",
+    "russian": "один"
+  },
+  {
+    "czech": "výkres",
+    "russian": "рисунок"
+  },
+  {
+    "czech": "východní",
+    "russian": "восток"
+  },
+  {
+    "czech": "platit",
+    "russian": "платить"
+  },
+  {
+    "czech": "singl",
+    "russian": "одинокий"
+  },
+  {
+    "czech": "dotek",
+    "russian": "трогать"
+  },
+  {
+    "czech": "informace",
+    "russian": "информация"
+  },
+  {
+    "czech": "vyjádřit",
+    "russian": "выражать"
+  },
+  {
+    "czech": "pusa",
+    "russian": "рот"
+  },
+  {
+    "czech": "dvůr",
+    "russian": "площадка"
+  },
+  {
+    "czech": "rovnat se",
+    "russian": "равный"
+  },
+  {
+    "czech": "desetinný",
+    "russian": "десятичная дробь"
+  },
+  {
+    "czech": "vy sám",
+    "russian": "сам"
+  },
+  {
+    "czech": "řízení",
+    "russian": "контроль"
+  },
+  {
+    "czech": "praxe",
+    "russian": "упражняться"
+  },
+  {
+    "czech": "zpráva",
+    "russian": "отчет"
+  },
+  {
+    "czech": "rovný",
+    "russian": "прямой"
+  },
+  {
+    "czech": "stoupat",
+    "russian": "рост"
+  },
+  {
+    "czech": "prohlášení",
+    "russian": "заявление"
+  },
+  {
+    "czech": "lepit",
+    "russian": "палка"
+  },
+  {
+    "czech": "oslava",
+    "russian": "вечеринка"
+  },
+  {
+    "czech": "semena",
+    "russian": "семена"
+  },
+  {
+    "czech": "předpokládat",
+    "russian": "предполагать"
+  },
+  {
+    "czech": "žena",
+    "russian": "женщина"
+  },
+  {
+    "czech": "pobřeží",
+    "russian": "побережье"
+  },
+  {
+    "czech": "banka",
+    "russian": "банк"
+  },
+  {
+    "czech": "doba",
+    "russian": "период"
+  },
+  {
+    "czech": "drát",
+    "russian": "проволока"
+  },
+  {
+    "czech": "Vybrat",
+    "russian": "выбирать"
+  },
+  {
+    "czech": "čistý",
+    "russian": "чистый"
+  },
+  {
+    "czech": "návštěva",
+    "russian": "посещать"
+  },
+  {
+    "czech": "trocha",
+    "russian": "кусочек"
+  },
+  {
+    "czech": "jehož",
+    "russian": "чей"
+  },
+  {
+    "czech": "přijaté",
+    "russian": "полученный"
+  },
+  {
+    "czech": "zahrada",
+    "russian": "сад"
+  },
+  {
+    "czech": "prosím",
+    "russian": "пожалуйста"
+  },
+  {
+    "czech": "podivný",
+    "russian": "странный"
+  },
+  {
+    "czech": "chycen",
+    "russian": "пойманный"
+  },
+  {
+    "czech": "klesl",
+    "russian": "упал"
+  },
+  {
+    "czech": "tým",
+    "russian": "команда"
+  },
+  {
+    "czech": "Bůh",
+    "russian": "Бог"
+  },
+  {
+    "czech": "kapitán",
+    "russian": "капитан"
+  },
+  {
+    "czech": "Přímo",
+    "russian": "прямой"
+  },
+  {
+    "czech": "prsten",
+    "russian": "кольцо"
+  },
+  {
+    "czech": "sloužit",
+    "russian": "служить"
+  },
+  {
+    "czech": "dítě",
+    "russian": "ребенок"
+  },
+  {
+    "czech": "poušť",
+    "russian": "пустыня"
+  },
+  {
+    "czech": "zvýšit",
+    "russian": "увеличивать"
+  },
+  {
+    "czech": "Dějiny",
+    "russian": "история"
+  },
+  {
+    "czech": "náklady",
+    "russian": "расходы"
+  },
+  {
+    "czech": "možná",
+    "russian": "может быть"
+  },
+  {
+    "czech": "podnikání",
+    "russian": "бизнес"
+  },
+  {
+    "czech": "samostatný",
+    "russian": "отдельный"
+  },
+  {
+    "czech": "přestávka",
+    "russian": "перерыв"
+  },
+  {
+    "czech": "strýc",
+    "russian": "дядя"
+  },
+  {
+    "czech": "lov",
+    "russian": "охота"
+  },
+  {
+    "czech": "tok",
+    "russian": "поток"
+  },
+  {
+    "czech": "dáma",
+    "russian": "леди"
+  },
+  {
+    "czech": "studentů",
+    "russian": "студенты"
+  },
+  {
+    "czech": "člověk",
+    "russian": "человек"
+  },
+  {
+    "czech": "umění",
+    "russian": "искусство"
+  },
+  {
+    "czech": "pocit",
+    "russian": "чувство"
+  },
+  {
+    "czech": "zásobování",
+    "russian": "поставлять"
+  },
+  {
+    "czech": "roh",
+    "russian": "угол"
+  },
+  {
+    "czech": "elektrický",
+    "russian": "электрический"
+  },
+  {
+    "czech": "hmyz",
+    "russian": "насекомые"
+  },
+  {
+    "czech": "plodiny",
+    "russian": "посевы"
+  },
+  {
+    "czech": "tón",
+    "russian": "тон"
+  },
+  {
+    "czech": "udeřil",
+    "russian": "ударять"
+  },
+  {
+    "czech": "písek",
+    "russian": "песок"
+  },
+  {
+    "czech": "doktor",
+    "russian": "врач"
+  },
+  {
+    "czech": "poskytnout",
+    "russian": "предоставлять"
+  },
+  {
+    "czech": "tím pádem",
+    "russian": "таким образом"
+  },
+  {
+    "czech": "zvyklý",
+    "russian": "не будет"
+  },
+  {
+    "czech": "kuchař",
+    "russian": "готовить"
+  },
+  {
+    "czech": "kosti",
+    "russian": "кости"
+  },
+  {
+    "czech": "ocas",
+    "russian": "хвост"
+  },
+  {
+    "czech": "deska",
+    "russian": "доска"
+  },
+  {
+    "czech": "moderní",
+    "russian": "современный"
+  },
+  {
+    "czech": "sloučenina",
+    "russian": "сложный"
+  },
+  {
+    "czech": "nebyl",
+    "russian": "не было"
+  },
+  {
+    "czech": "vejít se",
+    "russian": "соответствовать"
+  },
+  {
+    "czech": "přidání",
+    "russian": "добавление"
+  },
+  {
+    "czech": "patřit",
+    "russian": "принадлежать"
+  },
+  {
+    "czech": "bezpečný",
+    "russian": "безопасный"
+  },
+  {
+    "czech": "vojáků",
+    "russian": "солдаты"
+  },
+  {
+    "czech": "tipni si",
+    "russian": "предполагать"
+  },
+  {
+    "czech": "tichý",
+    "russian": "тихий"
+  },
+  {
+    "czech": "obchod",
+    "russian": "торговля"
+  },
+  {
+    "czech": "spíše",
+    "russian": "скорее"
+  },
+  {
+    "czech": "porovnat",
+    "russian": "сравнивать"
+  },
+  {
+    "czech": "dav",
+    "russian": "толпа"
+  },
+  {
+    "czech": "báseň",
+    "russian": "стих"
+  },
+  {
+    "czech": "užívat si",
+    "russian": "наслаждаться"
+  },
+  {
+    "czech": "Prvky",
+    "russian": "элементы"
+  },
+  {
+    "czech": "naznačit",
+    "russian": "указывать"
+  },
+  {
+    "czech": "až na",
+    "russian": "кроме"
+  },
+  {
+    "czech": "očekávat",
+    "russian": "ожидать"
+  },
+  {
+    "czech": "byt",
+    "russian": "плоский"
+  },
+  {
+    "czech": "zajímavý",
+    "russian": "интересный"
+  },
+  {
+    "czech": "smysl",
+    "russian": "смысл"
+  },
+  {
+    "czech": "tětiva",
+    "russian": "нить"
+  },
+  {
+    "czech": "foukat",
+    "russian": "дуть"
+  },
+  {
+    "czech": "slavný",
+    "russian": "известный"
+  },
+  {
+    "czech": "hodnota",
+    "russian": "ценить"
+  },
+  {
+    "czech": "křídla",
+    "russian": "крылья"
+  },
+  {
+    "czech": "hnutí",
+    "russian": "движение"
+  },
+  {
+    "czech": "pól",
+    "russian": "полюс"
+  },
+  {
+    "czech": "vzrušující",
+    "russian": "захватывающий"
+  },
+  {
+    "czech": "větví",
+    "russian": "ветви"
+  },
+  {
+    "czech": "tlustý",
+    "russian": "толстый"
+  },
+  {
+    "czech": "krev",
+    "russian": "кровь"
+  },
+  {
+    "czech": "lhát",
+    "russian": "ложь"
+  },
+  {
+    "czech": "bod",
+    "russian": "место"
+  },
+  {
+    "czech": "zvonek",
+    "russian": "колокол"
+  },
+  {
+    "czech": "zábava",
+    "russian": "веселье"
+  },
+  {
+    "czech": "hlasitý",
+    "russian": "громкий"
+  },
+  {
+    "czech": "zvážit",
+    "russian": "учитывать"
+  },
+  {
+    "czech": "navrhl",
+    "russian": "предложенный"
+  },
+  {
+    "czech": "tenký",
+    "russian": "тонкий"
+  },
+  {
+    "czech": "pozice",
+    "russian": "позиция"
+  },
+  {
+    "czech": "vstoupil",
+    "russian": "вошел"
+  },
+  {
+    "czech": "ovoce",
+    "russian": "фрукты"
+  },
+  {
+    "czech": "svázaný",
+    "russian": "связанный"
+  },
+  {
+    "czech": "bohatý",
+    "russian": "богатый"
+  },
+  {
+    "czech": "dolarů",
+    "russian": "доллары"
+  },
+  {
+    "czech": "poslat",
+    "russian": "отправлять"
+  },
+  {
+    "czech": "pohled",
+    "russian": "взгляд"
+  },
+  {
+    "czech": "hlavní",
+    "russian": "главный"
+  },
+  {
+    "czech": "japonský",
+    "russian": "Японский"
+  },
+  {
+    "czech": "proud",
+    "russian": "транслировать"
+  },
+  {
+    "czech": "planety",
+    "russian": "планеты"
+  },
+  {
+    "czech": "rytmus",
+    "russian": "ритм"
+  },
+  {
+    "czech": "Věda",
+    "russian": "наука"
+  },
+  {
+    "czech": "hlavní, důležitý",
+    "russian": "главный"
+  },
+  {
+    "czech": "pozorovat",
+    "russian": "наблюдать"
+  },
+  {
+    "czech": "trubka",
+    "russian": "трубка"
+  },
+  {
+    "czech": "nutné",
+    "russian": "необходимый"
+  },
+  {
+    "czech": "hmotnost",
+    "russian": "масса"
+  },
+  {
+    "czech": "maso",
+    "russian": "мясо"
+  },
+  {
+    "czech": "zvedl",
+    "russian": "поднят"
+  },
+  {
+    "czech": "proces",
+    "russian": "процесс"
+  },
+  {
+    "czech": "armáda",
+    "russian": "армия"
+  },
+  {
+    "czech": "čepice",
+    "russian": "шапка"
+  },
+  {
+    "czech": "vlastnictví",
+    "russian": "свойство"
+  },
+  {
+    "czech": "konkrétní",
+    "russian": "особый"
+  },
+  {
+    "czech": "plavat",
+    "russian": "плавать"
+  },
+  {
+    "czech": "podmínky",
+    "russian": "условия"
+  },
+  {
+    "czech": "aktuální",
+    "russian": "текущий"
+  },
+  {
+    "czech": "park",
+    "russian": "парк"
+  },
+  {
+    "czech": "prodat",
+    "russian": "продавать"
+  },
+  {
+    "czech": "rameno",
+    "russian": "плечо"
+  },
+  {
+    "czech": "průmysl",
+    "russian": "промышленность"
+  },
+  {
+    "czech": "umýt",
+    "russian": "стирать"
+  },
+  {
+    "czech": "blok",
+    "russian": "блокировать"
+  },
+  {
+    "czech": "šíření",
+    "russian": "распространение"
+  },
+  {
+    "czech": "dobytek",
+    "russian": "крупный рогатый скот"
+  },
+  {
+    "czech": "manželka",
+    "russian": "жена"
+  },
+  {
+    "czech": "ostrý",
+    "russian": "острый"
+  },
+  {
+    "czech": "společnost",
+    "russian": "компания"
+  },
+  {
+    "czech": "rádio",
+    "russian": "радио"
+  },
+  {
+    "czech": "studna",
+    "russian": "хорошо"
+  },
+  {
+    "czech": "akce",
+    "russian": "действие"
+  },
+  {
+    "czech": "hlavní město",
+    "russian": "капитал"
+  },
+  {
+    "czech": "továrny",
+    "russian": "заводы"
+  },
+  {
+    "czech": "usadil",
+    "russian": "поселился"
+  },
+  {
+    "czech": "žlutá",
+    "russian": "желтый"
+  },
+  {
+    "czech": "není",
+    "russian": "не"
+  },
+  {
+    "czech": "jižní",
+    "russian": "южный"
+  },
+  {
+    "czech": "nákladní auto",
+    "russian": "грузовик"
+  },
+  {
+    "czech": "veletrh",
+    "russian": "справедливый"
+  },
+  {
+    "czech": "vytištěné",
+    "russian": "напечатанный"
+  },
+  {
+    "czech": "ne",
+    "russian": "не стал бы"
+  },
+  {
+    "czech": "vpřed",
+    "russian": "предстоящий"
+  },
+  {
+    "czech": "šance",
+    "russian": "шанс"
+  },
+  {
+    "czech": "narozený",
+    "russian": "рожденный"
+  },
+  {
+    "czech": "úroveň",
+    "russian": "уровень"
+  },
+  {
+    "czech": "trojúhelník",
+    "russian": "треугольник"
+  },
+  {
+    "czech": "molekul",
+    "russian": "молекулы"
+  },
+  {
+    "czech": "Francie",
+    "russian": "Франция"
+  },
+  {
+    "czech": "opakoval",
+    "russian": "повторенный"
+  },
+  {
+    "czech": "sloupec",
+    "russian": "столбец"
+  },
+  {
+    "czech": "západní",
+    "russian": "западный"
+  },
+  {
+    "czech": "kostel",
+    "russian": "церковь"
+  },
+  {
+    "czech": "sestra",
+    "russian": "сестра"
+  },
+  {
+    "czech": "kyslík",
+    "russian": "кислород"
+  },
+  {
+    "czech": "množný",
+    "russian": "множественное число"
+  },
+  {
+    "czech": "rozličný",
+    "russian": "различный"
+  },
+  {
+    "czech": "souhlasil",
+    "russian": "согласованный"
+  },
+  {
+    "czech": "naproti",
+    "russian": "противоположный"
+  },
+  {
+    "czech": "špatně",
+    "russian": "неправильный"
+  },
+  {
+    "czech": "schéma",
+    "russian": "диаграмма"
+  },
+  {
+    "czech": "připravený",
+    "russian": "готовый"
+  },
+  {
+    "czech": "dosti",
+    "russian": "симпатичный"
+  },
+  {
+    "czech": "řešení",
+    "russian": "решение"
+  },
+  {
+    "czech": "čerstvý",
+    "russian": "свежий"
+  },
+  {
+    "czech": "prodejna",
+    "russian": "магазин"
+  },
+  {
+    "czech": "zvláště",
+    "russian": "особенно"
+  },
+  {
+    "czech": "obuv",
+    "russian": "обувь"
+  },
+  {
+    "czech": "vlastně",
+    "russian": "на самом деле"
+  },
+  {
+    "czech": "nos",
+    "russian": "нос"
+  },
+  {
+    "czech": "strach",
+    "russian": "испуганный"
+  },
+  {
+    "czech": "mrtví",
+    "russian": "мертвый"
+  },
+  {
+    "czech": "cukr",
+    "russian": "сахар"
+  },
+  {
+    "czech": "přídavné jméno",
+    "russian": "прилагательное"
+  },
+  {
+    "czech": "Obr",
+    "russian": "инжир"
+  },
+  {
+    "czech": "kancelář",
+    "russian": "офис"
+  },
+  {
+    "czech": "obrovský",
+    "russian": "огромный"
+  },
+  {
+    "czech": "pistole",
+    "russian": "пистолет"
+  },
+  {
+    "czech": "podobný",
+    "russian": "похожий"
+  },
+  {
+    "czech": "smrt",
+    "russian": "смерть"
+  },
+  {
+    "czech": "skóre",
+    "russian": "счет"
+  },
+  {
+    "czech": "vpřed",
+    "russian": "вперед"
+  },
+  {
+    "czech": "natažené",
+    "russian": "растянутый"
+  },
+  {
+    "czech": "Zkušenosti",
+    "russian": "опыт"
+  },
+  {
+    "czech": "růže",
+    "russian": "Роза"
+  },
+  {
+    "czech": "dovolit",
+    "russian": "позволять"
+  },
+  {
+    "czech": "strach",
+    "russian": "страх"
+  },
+  {
+    "czech": "pracovníků",
+    "russian": "рабочие"
+  },
+  {
+    "czech": "Washington",
+    "russian": "Вашингтон"
+  },
+  {
+    "czech": "řecký",
+    "russian": "Греческий"
+  },
+  {
+    "czech": "ženy",
+    "russian": "женщины"
+  },
+  {
+    "czech": "koupil",
+    "russian": "купил"
+  },
+  {
+    "czech": "vedený",
+    "russian": "вел"
+  },
+  {
+    "czech": "březen",
+    "russian": "маршировать"
+  },
+  {
+    "czech": "severní",
+    "russian": "северный"
+  },
+  {
+    "czech": "vytvořit",
+    "russian": "создавать"
+  },
+  {
+    "czech": "obtížný",
+    "russian": "трудный"
+  },
+  {
+    "czech": "zápas",
+    "russian": "соответствовать"
+  },
+  {
+    "czech": "vyhrát",
+    "russian": "победить"
+  },
+  {
+    "czech": "ne",
+    "russian": "не делает"
+  },
+  {
+    "czech": "ocel",
+    "russian": "сталь"
+  },
+  {
+    "czech": "celkový",
+    "russian": "общий"
+  },
+  {
+    "czech": "obchod",
+    "russian": "иметь дело"
+  },
+  {
+    "czech": "určit",
+    "russian": "определять"
+  },
+  {
+    "czech": "večer",
+    "russian": "вечер"
+  },
+  {
+    "czech": "ani",
+    "russian": "ни"
+  },
+  {
+    "czech": "lano",
+    "russian": "веревка"
+  },
+  {
+    "czech": "bavlna",
+    "russian": "хлопок"
+  },
+  {
+    "czech": "jablko",
+    "russian": "яблоко"
+  },
+  {
+    "czech": "podrobnosti",
+    "russian": "подробности"
+  },
+  {
+    "czech": "celý",
+    "russian": "весь"
+  },
+  {
+    "czech": "kukuřice",
+    "russian": "кукуруза"
+  },
+  {
+    "czech": "látek",
+    "russian": "вещества"
+  },
+  {
+    "czech": "vůně",
+    "russian": "запах"
+  },
+  {
+    "czech": "nástroje",
+    "russian": "инструменты"
+  },
+  {
+    "czech": "podmínky",
+    "russian": "условия"
+  },
+  {
+    "czech": "krávy",
+    "russian": "коровы"
+  },
+  {
+    "czech": "dráha",
+    "russian": "отслеживать"
+  },
+  {
+    "czech": "dorazil",
+    "russian": "приехал"
+  },
+  {
+    "czech": "nachází se",
+    "russian": "располагается"
+  },
+  {
+    "czech": "Vážený pane",
+    "russian": "сэр"
+  },
+  {
+    "czech": "sedadlo",
+    "russian": "сиденье"
+  },
+  {
+    "czech": "divize",
+    "russian": "разделение"
+  },
+  {
+    "czech": "účinek",
+    "russian": "эффект"
+  },
+  {
+    "czech": "zdůraznit",
+    "russian": "подчеркнуть"
+  },
+  {
+    "czech": "Pohled",
+    "russian": "вид"
+  },
+  {
+    "czech": "smutný",
+    "russian": "грустный"
+  },
+  {
+    "czech": "škaredý",
+    "russian": "уродливый"
+  },
+  {
+    "czech": "nudný",
+    "russian": "скучный"
+  },
+  {
+    "czech": "zaneprázdněný",
+    "russian": "занятый"
+  },
+  {
+    "czech": "pozdě",
+    "russian": "поздно"
+  },
+  {
+    "czech": "horší",
+    "russian": "худший"
+  },
+  {
+    "czech": "několik",
+    "russian": "несколько"
+  },
+  {
+    "czech": "žádný",
+    "russian": "никто"
+  },
+  {
+    "czech": "proti",
+    "russian": "против"
+  },
+  {
+    "czech": "zřídka",
+    "russian": "редко"
+  },
+  {
+    "czech": "ani",
+    "russian": "ни один"
+  },
+  {
+    "czech": "zítra",
+    "russian": "завтра"
+  },
+  {
+    "czech": "včera",
+    "russian": "вчера"
+  },
+  {
+    "czech": "odpoledne",
+    "russian": "полдень"
+  },
+  {
+    "czech": "Měsíc",
+    "russian": "месяц"
+  },
+  {
+    "czech": "Neděle",
+    "russian": "Воскресенье"
+  },
+  {
+    "czech": "pondělí",
+    "russian": "Понедельник"
+  },
+  {
+    "czech": "úterý",
+    "russian": "Вторник"
+  },
+  {
+    "czech": "středa",
+    "russian": "Среда"
+  },
+  {
+    "czech": "Čtvrtek",
+    "russian": "Четверг"
+  },
+  {
+    "czech": "pátek",
+    "russian": "Пятница"
+  },
+  {
+    "czech": "sobota",
+    "russian": "Суббота"
+  },
+  {
+    "czech": "podzim",
+    "russian": "осень"
+  },
+  {
+    "czech": "severní",
+    "russian": "север"
+  },
+  {
+    "czech": "jižní",
+    "russian": "юг"
+  },
+  {
+    "czech": "hladový",
+    "russian": "голодный"
+  },
+  {
+    "czech": "žíznivý",
+    "russian": "испытывающий жажду"
+  },
+  {
+    "czech": "mokré",
+    "russian": "влажный"
+  },
+  {
+    "czech": "nebezpečný",
+    "russian": "опасный"
+  },
+  {
+    "czech": "přítel",
+    "russian": "друг"
+  },
+  {
+    "czech": "rodič",
+    "russian": "родитель"
+  },
+  {
+    "czech": "dcera",
+    "russian": "дочь"
+  },
+  {
+    "czech": "manžel",
+    "russian": "муж"
+  },
+  {
+    "czech": "kuchyně",
+    "russian": "кухня"
+  },
+  {
+    "czech": "koupelna",
+    "russian": "ванная комната"
+  },
+  {
+    "czech": "ložnice",
+    "russian": "Спальня"
+  },
+  {
+    "czech": "obývací pokoj",
+    "russian": "гостиная"
+  },
+  {
+    "czech": "město",
+    "russian": "город"
+  },
+  {
+    "czech": "student",
+    "russian": "студент"
+  },
+  {
+    "czech": "pero",
+    "russian": "ручка"
+  },
+  {
+    "czech": "snídaně",
+    "russian": "завтрак"
+  },
+  {
+    "czech": "oběd",
+    "russian": "обед"
+  },
+  {
+    "czech": "večeře",
+    "russian": "ужин"
+  },
+  {
+    "czech": "jídlo",
+    "russian": "еда"
+  },
+  {
+    "czech": "banán",
+    "russian": "банан"
+  },
+  {
+    "czech": "oranžový",
+    "russian": "апельсин"
+  },
+  {
+    "czech": "citrón",
+    "russian": "лимон"
+  },
+  {
+    "czech": "zeleniny",
+    "russian": "овощной"
+  },
+  {
+    "czech": "brambor",
+    "russian": "картофель"
+  },
+  {
+    "czech": "rajče",
+    "russian": "помидор"
+  },
+  {
+    "czech": "cibule",
+    "russian": "лук"
+  },
+  {
+    "czech": "salát",
+    "russian": "салат"
+  },
+  {
+    "czech": "hovězí",
+    "russian": "говядина"
+  },
+  {
+    "czech": "vepřové",
+    "russian": "свинина"
+  },
+  {
+    "czech": "kuře",
+    "russian": "курица"
+  },
+  {
+    "czech": "chléb",
+    "russian": "хлеб"
+  },
+  {
+    "czech": "máslo",
+    "russian": "масло"
+  },
+  {
+    "czech": "sýr",
+    "russian": "сыр"
+  },
+  {
+    "czech": "vejce",
+    "russian": "яйцо"
+  },
+  {
+    "czech": "rýže",
+    "russian": "рис"
+  },
+  {
+    "czech": "těstoviny",
+    "russian": "макаронные изделия"
+  },
+  {
+    "czech": "polévka",
+    "russian": "суп"
+  },
+  {
+    "czech": "dort",
+    "russian": "торт"
+  },
+  {
+    "czech": "káva",
+    "russian": "кофе"
+  },
+  {
+    "czech": "čaj",
+    "russian": "чай"
+  },
+  {
+    "czech": "džus",
+    "russian": "сок"
+  },
+  {
+    "czech": "sůl",
+    "russian": "соль"
+  },
+  {
+    "czech": "pepř",
+    "russian": "перец"
+  },
+  {
+    "czech": "napít se",
+    "russian": "напиток"
+  },
+  {
+    "czech": "upéct",
+    "russian": "выпекать"
+  },
+  {
+    "czech": "chuť",
+    "russian": "вкус"
+  },
+  {
+    "czech": "oblek",
+    "russian": "подходить"
+  },
+  {
+    "czech": "košile",
+    "russian": "рубашка"
+  },
+  {
+    "czech": "sukně",
+    "russian": "юбка"
+  },
+  {
+    "czech": "kalhoty",
+    "russian": "брюки"
+  },
+  {
+    "czech": "kabát",
+    "russian": "пальто"
+  },
+  {
+    "czech": "Taška",
+    "russian": "сумка"
+  },
+  {
+    "czech": "šedá",
+    "russian": "серый"
+  },
+  {
+    "czech": "růžový",
+    "russian": "розовый"
+  }
+]

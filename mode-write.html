@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Česky — Написать перевод</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="quiz-page">
+
+        <header class="quiz-header">
+
+            <a href="index.html" class="back-button">
+                ← На главную
+            </a>
+
+            <div class="quiz-mode">
+                ČESKY <span>→</span> НАПИСАТЬ РУССКИЙ
+            </div>
+
+        </header>
+
+
+        <section class="quiz-card-container">
+
+            <div class="quiz-card" id="quiz-card">
+
+                <!-- ЛИЦЕВАЯ СТОРОНА -->
+
+                <div class="quiz-card-face quiz-card-front">
+
+                    <div class="word-container">
+
+                        <div class="word-label">
+                            ČESKY
+                        </div>
+
+                        <div class="czech-word" id="czech-word">
+                            Загрузка...
+                        </div>
+
+                    </div>
+
+
+                    <div class="write-answer">
+
+                        <input
+                            type="text"
+                            id="answer-input"
+                            placeholder="Введите перевод..."
+                            autocomplete="off"
+                            spellcheck="false"
+                        >
+
+                        <button
+                            id="check-button"
+                            type="button"
+                        >
+                            Проверить
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ОБРАТНАЯ СТОРОНА -->
+
+                <div class="quiz-card-face quiz-card-back">
+
+                    <div
+                        class="result-icon"
+                        id="result-icon"
+                    >
+                        ✓
+                    </div>
+
+                    <div
+                        class="result-label"
+                        id="result-label"
+                    >
+                        ПРАВИЛЬНО
+                    </div>
+
+                    <div
+                        class="result-word"
+                        id="result-word"
+                    >
+                        —
+                    </div>
+
+                    <div class="result-description">
+                        Правильный ответ
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="progress.js"></script>
+    <script src="mode-write.js"></script>
+
+</body>
+
+</html>
